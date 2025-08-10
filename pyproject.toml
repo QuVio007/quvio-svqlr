@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quvio-svqlr"
+version = "1.0.0"
+description = "QuVio SV-QLR: Symmetry-Verified Quantum Linear Response (static observables) with ZNE and classical shadows"
+authors = [{name="Sergio Avila Cordova"}]
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/QuVio007/quvio-svqlr"
+Repository = "https://github.com/QuVio007/quvio-svqlr"
+
+[project.scripts]
+quvio-svqlr = "quvio_svqlr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
